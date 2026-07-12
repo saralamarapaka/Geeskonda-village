@@ -430,3 +430,34 @@ onkeyup="searchPlaces()">
     </div>
     <a class="open-btn" href="https://www.google.com/maps?q=17.98629,79.71719" target="_blank">Open Map</a>
 </div>
+</div>
+
+<footer>
+    <p>© 2026 Warangal District - Geesugonda Mandal</p>
+    <p>Developed using OU & OTBI Project Template</p>
+</footer>
+
+<script>
+
+function searchPlaces() {
+
+    let input = document.getElementById("search").value.toLowerCase();
+
+    let places = document.getElementsByClassName("place");
+
+    for (let i = 0; i < places.length; i++) {
+
+        let text = places[i].innerText.toLowerCase();
+
+        if (text.indexOf(input) > -1) {
+            places[i].style.display = "flex";
+        } else {
+            places[i].style.display = "none";
+        }
+    }
+}
+
+</script>
+
+</body>
+</html>
