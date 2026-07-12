@@ -1,1 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 
+<title>Warangal District - Geesugonda Mandal</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:#f5f7fb;
+}
+
+header{
+    background:#0d47a1;
+    color:white;
+    padding:15px;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    box-shadow:0 2px 8px rgba(0,0,0,.25);
+}
+
+.logo{
+    width:55px;
+    height:55px;
+    object-fit:contain;
+    cursor:pointer;
+}
+
+.title{
+    text-align:center;
+    flex:1;
+}
+
+.title h1{
+    font-size:28px;
+}
+
+.title h2{
+    font-size:18px;
+    font-weight:normal;
+    margin-top:5px;
+}
+
+.search-box{
+    width:95%;
+    max-width:700px;
+    margin:20px auto;
+}
+
+.search-box input{
+    width:100%;
+    padding:14px;
+    border-radius:10px;
+    border:1px solid #bbb;
+    font-size:16px;
+    outline:none;
+}
+
+.search-box input:focus{
+    border-color:#0d47a1;
+}
+
+.container{
+    width:95%;
+    max-width:1000px;
+    margin:auto;
+    padding-bottom:40px;
+}
+
+.place{
+    background:white;
+    border-radius:10px;
+    margin-bottom:15px;
+    padding:15px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    box-shadow:0 2px 6px rgba(0,0,0,.15);
+    transition:.3s;
+}
+
+.place:hover{
+    transform:translateY(-2px);
+}
+
+.left{
+    display:flex;
+    align-items:center;
+    gap:15px;
+}
+
+.icon{
+    width:55px;
+    height:55px;
+    border-radius:50%;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-size:28px;
+    background:#e3f2fd;
+}
+
+.info h3{
+    color:#0d47a1;
+    margin-bottom:6px;
+}
+
+.info p{
+    color:#555;
+}
+
+a{
+    text-decoration:none;
+}
+
+.open-btn{
+    background:#0d47a1;
+    color:white;
+    padding:10px 16px;
+    border-radius:8px;
+    font-weight:bold;
+}
+
+.open-btn:hover{
+    background:#1565c0;
+}
+
+footer{
+    text-align:center;
+    background:#0d47a1;
+    color:white;
+    padding:15px;
+    margin-top:30px;
+}
+
+@media(max-width:700px){
+
+header{
+flex-direction:column;
+gap:10px;
+}
+
+.place{
+flex-direction:column;
+align-items:flex-start;
+gap:15px;
+}
+
+.open-btn{
+width:100%;
+text-align:center;
+}
+
+}
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<img src="home-logo.png" class="logo">
+
+<div class="title">
+<h1>WARANGAL DISTRICT</h1>
+<h2>GEESUGONDA MANDAL</h2>
+</div>
+
+<img src="github-logo.png" class="logo">
+
+</header>
+
+<div class="search-box">
+
+<input
+type="text"
+id="search"
+placeholder="Search Place..."
+onkeyup="searchPlaces()">
+
+</div>
+
+<div class="container" id="places">
